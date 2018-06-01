@@ -37,3 +37,9 @@ Kullanıcı siteye girince karşısında siteyi tanıtan yazı ve alt kısmında
 * NoSql database tasarımı
 * Birden fazla kişiyle git'i efektif şekilde kullanabilmek
 * Node.js ile server oluşturma ve api tasarımı.
+
+## Component Yapısı
+
+![](https://raw.githubusercontent.com/burhanyilmaz/neredenbaslamaliyim/master/resources/images/component.png)
+![](https://raw.githubusercontent.com/burhanyilmaz/neredenbaslamaliyim/master/resources/images/component1.png)
+
