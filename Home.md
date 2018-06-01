@@ -6,3 +6,5 @@
 [Proje Mockups](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Mockups)
 
 [Nasıl katkı sağlayabilirim?](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Nasıl-katkı-sağlayabilirim%3F)
+
+[Projeyle İlgili Beyin Fırtınası Yapalım](https://github.com/burhanyilmaz/nereden-baslamaliyim/issues/1)
