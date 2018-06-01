@@ -1,0 +1,1 @@
+Öncelikle projeyi forklayarak başlayabilirsin.
