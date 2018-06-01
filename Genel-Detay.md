@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/burhanyilmaz/neredenbaslamaliyim/master/resources/images/logo.png)
-
 **Projenin Adı:** Nereden Başlamalıyım?
 
 **Projenin Amacı:** Bilgisayar dünyasına giriş yapmak isteyip nereden başlayacağını bilmeyenlere yol göstermek.
