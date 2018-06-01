@@ -1,2 +1,8 @@
 # Nereden Başlamalıyım?
 ![](https://raw.githubusercontent.com/burhanyilmaz/neredenbaslamaliyim/master/resources/images/logo.png)
+## İçerik
+[Proje Genel Detay](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Genel-Detay)
+
+[Proje Mockups](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Mockups)
+
+[Nasıl katkı sağlayabilirim?](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Nasıl-katkı-sağlayabilirim%3F)
