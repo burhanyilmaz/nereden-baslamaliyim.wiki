@@ -8,3 +8,5 @@
 [Nasıl katkı sağlayabilirim?](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Nasıl-katkı-sağlayabilirim%3F)
 
 [Projeyle İlgili Beyin Fırtınası Yapalım](https://github.com/burhanyilmaz/nereden-baslamaliyim/issues/1)
+
+[Projeye Katkı Sağlayacaklar](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Projeye-Katkı-Sağlayacaklar)
