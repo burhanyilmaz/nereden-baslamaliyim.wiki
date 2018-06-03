@@ -1,4 +1,4 @@
-[Proje Genel Detay](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Genel-Detay)
+### [Proje Genel Detay](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Genel-Detay)
 
 [Proje Mockups](https://github.com/burhanyilmaz/nereden-baslamaliyim/wiki/Mockups)
 
