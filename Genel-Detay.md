@@ -26,8 +26,8 @@ Kullanıcı siteye girince karşısında siteyi tanıtan yazı ve alt kısmında
 * Backend: NodeJs (Express)
 * Veritabanı: MongoDB
 * Proje Yönetimi
-* Versiyonlama: Gitlab
-* Görev Paylaşımı: Trello / Gitlab Board
+* Versiyonlama: Github
+* Görev Paylaşımı: Trello / Github Board
 
 **Proje Bittiğinde Kazanılacak Tecrübeler**
 * Backend ve frontend tasarımı yapma
