@@ -37,7 +37,6 @@ Kullanıcı siteye girince karşısında siteyi tanıtan yazı ve alt kısmında
 * Node.js ile server oluşturma ve api tasarımı.
 
 ## Component Yapısı
-
-![](https://raw.githubusercontent.com/burhanyilmaz/neredenbaslamaliyim/master/resources/images/component.png)
-![](https://raw.githubusercontent.com/burhanyilmaz/neredenbaslamaliyim/master/resources/images/component1.png)
+![](https://github.com/burhanyilmaz/nereden-baslamaliyim/blob/master/resources/images/component/component.png?raw=true)
+![](https://github.com/burhanyilmaz/nereden-baslamaliyim/blob/master/resources/images/component/component1.png?raw=true)
 
